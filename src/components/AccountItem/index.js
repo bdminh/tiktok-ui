@@ -10,7 +10,7 @@ function AccountItem() {
         <div className={cx("wrapper")}>
             <img
                 className={cx("avatar")}
-                src="https://p16-sign-va.tiktokcdn.com/tos-maliva-avt-0068/abc5be1eeafe18df397f3730902da4c1~c5_100x100.jpeg?lk3s=a5d48078&x-expires=1713589200&x-signature=DIzNGvLSndtePlOZIf2WqpZ6gxY%3D"
+                src="https://p16-sign-va.tiktokcdn.com/tos-maliva-avt-0068/abc5be1eeafe18df397f3730902da4c1~c5_100x100.jpeg?lk3s=30310797&x-expires=1713970800&x-signature=XZeNvrKoAyWW6Jfac1qOaoiAPg8%3D"
                 alt="Hoaa"
             />
             <div className={cx("info")}>
