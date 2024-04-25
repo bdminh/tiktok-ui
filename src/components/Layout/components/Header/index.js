@@ -19,7 +19,7 @@ import images from "~/assets/images";
 import Menu from "~/components/Popper/Menu";
 import { InboxIcon, MessageIcon, UploadIcon } from "~/components/Icons";
 import Image from "~/components/Image";
-import Search from "~/components/Search";
+import Search from "~/components/Layout/components/Search";
 
 const cx = classNames.bind(styles);
 
