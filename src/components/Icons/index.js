@@ -1,6 +1,6 @@
 export const UploadIcon = ({ width = "3.2rem", height = "3.2rem", className }) => (
     <svg
-        class={className}
+        className={className}
         width={width}
         data-e2e=""
         height={height}
