@@ -1,7 +1,7 @@
-import PropTypes from "prop-types";
 import classNames from "classnames/bind";
-import styles from "./SuggestedAccounts.module.scss";
+import PropTypes from "prop-types";
 import AccountItem from "./AccountItem";
+import styles from "./SuggestedAccounts.module.scss";
 
 const cx = classNames.bind(styles);
 
